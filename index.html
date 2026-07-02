@@ -238,7 +238,7 @@
           <input type="email" id="df-nl-email" name="email" placeholder="your@email.com" required>
           <button type="submit" class="btn btn-navy">Subscribe</button>
         </form>
-        <small id="df-nl-note">Double opt-in. Unsubscribe anytime.</small>
+        <small id="df-nl-note">Double opt-in. Unsubscribe anytime. No tracking.</small>
       </div>
     </div>
   </section>
@@ -274,24 +274,28 @@
         var btn = form.querySelector('button');
         btn.disabled = true;
         btn.textContent = 'Subscribing…';
-        fetch('https://subscriber.evobiosys.org/subscribe', {
+        fetch('https://subscriber.questhub.eco/subscribe', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: email, source: 'developmental-field.org', project: 'Developmental Field' })
+          body: JSON.stringify({ email: email, project: 'developmental-field', source: 'developmental-field.org', gdpr: true })
         })
           .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-          .then(function () {
+          .then(function (data) {
             document.getElementById('df-nl-email').value = '';
             btn.disabled = false;
             btn.textContent = 'Subscribe';
-            note.textContent = 'Confirmed — check your inbox to complete your subscription.';
             note.style.color = 'var(--navy)';
             note.style.fontSize = '1rem';
+            if (data && data.status === 'already_subscribed') {
+              note.textContent = "You're already on the list.";
+            } else {
+              note.textContent = 'Almost there — check your inbox to confirm.';
+            }
           })
           .catch(function () {
             btn.disabled = false;
             btn.textContent = 'Subscribe';
-            note.textContent = 'Something went wrong — try again or reach out directly.';
+            note.textContent = 'Subscription service is briefly unavailable — please try again later.';
           });
       });
     })();
