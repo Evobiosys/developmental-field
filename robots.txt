@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://developmental-field.org/sitemap.xml
