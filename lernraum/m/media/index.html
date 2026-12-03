@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later -->
+<!-- Media page ("Hören & Sehen"): one empty container, media.js draws the list of audio and video items into #app. -->
+<html lang="de">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="media.document_title">Hören & Sehen · Lernraum</title>
+  <link rel="stylesheet" href="/lernraum/shared/theme.css">
+  <link rel="stylesheet" href="/lernraum/m/media/media.css">
+</head>
+<body>
+  <header class="topbar" data-topbar></header>
+  <main class="page">
+    <h1 data-i18n="media.heading"></h1>
+    <div id="app"><p class="lead" data-i18n="media.loading"></p></div>
+  </main>
+  <script type="module" src="/lernraum/shared/nav.js"></script>
+  <script type="module" src="/lernraum/m/media/media.js"></script>
+</body>
+</html>

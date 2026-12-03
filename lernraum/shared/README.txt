@@ -47,6 +47,9 @@ FONTS (the learner picks the reading font in the study page settings "Aa")
   Source: npm packages @fontsource/<family> (all OFL-1.1), version 5.3.x, fetched 2026-12-03 with `npm pack`; copy files/<family>-(latin|latin-ext)-(400|600|700)-(normal|italic).woff2
   into fonts/<id>/, add the licence (package/LICENSE) as OFL.txt, add @font-face lines to fonts.css (url relative to the css file) and an entry to fonts.json.
 
+  Symbols fallback (arrows, maths, check marks such as U+21D4 are missing in the reading fonts): fonts/noto-sans-math (subset face, unicode-range) is
+  built by fonts/make_symbol_faces.py; fonts.css loads it as fallback after the chosen font. SVG figures embed the same face via pipeline/pdf/figure_fonts.py.
+
 TEST     node --test tests/js/*.test.mjs   (pure helpers, both store backends, i18n)   |   scripts/e2e.sh foundation   |   scripts/e2e_static.sh
 EXTEND   Example, a shared helper two modules need (say a date formatter): add web/shared/dates.js with a pure exported function,
          a test tests/js/dates.test.mjs (import "../../web/shared/dates.js"), import it in pages as "/shared/dates.js", list it above.

@@ -11,6 +11,7 @@
   "shell.greeting_name": "Schön, dass du da bist, {name}.",
   "shell.readiness": "Wie bereit bin ich: {n} %",
   "shell.readiness_ready": "Wie bereit bin ich: bereit",
+  "shell.readiness_invite": "Wie bereit bin ich: fast so weit",
   "shell.next_title": "Dein nächster kleiner Schritt",
   "shell.more_progress": "Mehr zu deinem Fortschritt",
   "shell.empty_text": "Noch liegt hier nichts. Leg deine Unterlagen ab, dann beginnt dein Lernraum zu wachsen.",

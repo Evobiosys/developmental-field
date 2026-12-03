@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "kind": "audio",
+  "title": "Demo-Ton zum Ausprobieren",
+  "questions": [
+    "q01",
+    "q02"
+  ],
+  "seconds": 2,
+  "transcript": "audio/demo-ton.transcript.json",
+  "credits": "Erzeugter Testton (Demo), keine Sprache.",
+  "made_at": "2026-12-03T12:00:00Z"
+}

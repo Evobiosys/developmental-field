@@ -9,6 +9,7 @@ import { moduleText, renderTopbar } from "/lernraum/shared/nav.js";
 import * as logic from "/lernraum/shared/plan_logic.js";
 import { getPref, PREFS_EVENT } from "/lernraum/shared/prefs.js";
 import { loadState } from "/lernraum/shared/progress_state.js";
+import { readinessStage } from "/lernraum/shared/ready_gate.js";
 import { getExam, isStaticMode } from "/lernraum/shared/store.js";
 
 const SOURCE_URL = "https://github.com/Evobiosys/lernraum";
@@ -82,10 +83,12 @@ function drawNextStep() {
     next.hidden = false;
     return;
   }
-  const { percent, ready } = logic.readinessView(state.readiness);
+  const { percent } = logic.readinessView(state.readiness);
+  const stage = readinessStage(state.readiness, getPref("last_mock_at")); // D4: "bereit" only after a fresh Probeprüfung, same as the progress page
+  const line = { ready: t("shell.readiness_ready"), invite: t("shell.readiness_invite") }[stage] ?? t("shell.readiness", { n: percent });
   const steps = logic.planFor(logic.daysUntil(state.exam?.exam_date), { readiness: state.readiness });
   const first = steps.find((step) => step.href) ?? steps[0];
-  const items = [paragraph(ready ? t("shell.readiness_ready") : t("shell.readiness", { n: percent }), "small-readiness"), paragraph(t("shell.next_title"), "next-title"), paragraph(t(`progress.plan.${first.id}`), "step-text")];
+  const items = [paragraph(line, "small-readiness"), paragraph(t("shell.next_title"), "next-title"), paragraph(t(`progress.plan.${first.id}`), "step-text")];
   if (first.href) items.push(button(t(`progress.plan_short.${first.id}`), first.href, "button primary"));
   items.push(button(t("shell.more_progress"), "/lernraum/m/progress/", "button quiet"));
   next.replaceChildren(...items);

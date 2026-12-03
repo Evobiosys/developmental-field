@@ -29,6 +29,15 @@
       "static": true
     },
     {
+      "name": "media",
+      "title": "Hören & Sehen",
+      "description": "Erklärungen zum Zuhören und Anschauen, mit Text zum Mitlesen.",
+      "icon": "headphones",
+      "order": 45,
+      "entry": "/lernraum/m/media/",
+      "static": true
+    },
+    {
       "name": "progress",
       "title": "Fortschritt",
       "description": "Sieh, wie weit du schon bist, und finde deinen nächsten kleinen Schritt.",

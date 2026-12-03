@@ -7,7 +7,7 @@ import { applyStrings, currentLanguage, LANGUAGE_EVENT, loadStrings, t } from "/
 import { applyFont, getPref, setPref } from "/lernraum/shared/prefs.js";
 import { setExam } from "/lernraum/shared/store.js";
 import { drawBloom } from "/lernraum/m/progress/bloom.js";
-import { readyGate } from "/lernraum/m/progress/ready_gate.js";
+import { readinessStage } from "/lernraum/shared/ready_gate.js";
 import { daysUntil, milestonesReached, planFor, readinessView } from "/lernraum/shared/plan_logic.js";
 import { loadState } from "/lernraum/shared/progress_state.js";
 import { masteryLevel } from "/lernraum/shared/store.js";
@@ -46,7 +46,7 @@ function examLine() {
 
 /** D4: "bereit" only at >= 95 % plus a Probeprüfung in the last 24 h; before that a calm invitation (S4 R29). */
 function gate() {
-  return readyGate(readinessView(state.readiness).ready, getPref("last_mock_at"));
+  return readinessStage(state.readiness, getPref("last_mock_at"));
 }
 
 function drawHero() {

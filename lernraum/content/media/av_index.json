@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "audio-demo-ton",
+      "kind": "audio",
+      "file": "audio/demo-ton.wav",
+      "title": "Demo-Ton zum Ausprobieren",
+      "questions": [
+        "q01",
+        "q02"
+      ],
+      "seconds": 2,
+      "transcript": "av_transcripts/demo-ton.audio.json",
+      "credits": "Erzeugter Testton (Demo), keine Sprache.",
+      "made_at": "2026-12-03T12:00:00Z"
+    }
+  ]
+}
