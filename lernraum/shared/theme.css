@@ -1,0 +1,134 @@
+/* SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later
+ *
+ * THEME TOKENS: the single place for colours, fonts, spacing.
+ * Every page loads this file. Modules use the variables, never raw colours,
+ * so the whole platform can be restyled by editing this file only.
+ *
+ * LOOK: warm cream and deep violet ( Cormorant Garamond
+ * headings, Nunito Sans text, near-square corners, lots of air). All text pairs meet WCAG AA.
+ * COLOUR ROLES (Kosslyn "informative change": one colour = one meaning, everywhere):
+ *   --accent  the one thing to do / the exam-critical item     --ok    recalled, known
+ *   --grow    not yet known (warm amber, never red)             --text-soft  secondary info
+ * FONTS: local files only (fonts.css). Never link web fonts; the server's CSP blocks them anyway.
+ *   --font-display headings | --font-body study text (the learner can change it: prefs.js applyFont) | --font-ui controls
+ */
+@import url("fonts.css");
+
+:root {
+  color-scheme: light dark;
+  --font-display: "Cormorant Garamond", "EB Garamond", "Iowan Old Style", Georgia, serif;
+  --font-body: "Nunito Sans", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-ui: "Nunito Sans", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --surface-soft: #f3efe9;
+  --text: #1d1e20;
+  --heading: #1f1346;
+  --text-soft: #5f6275;
+  --line: #e6e0d6;
+  --accent: #673de6;
+  --accent-strong: #5025d1;
+  --accent-soft: #efeafd;
+  --accent-text: #ffffff;
+  --link: #5025d1;
+  --ok: #007a63;
+  --ok-soft: #e0f3ee;
+  --grow: #8a5a00;
+  --grow-soft: #fbf0d9;
+  --term: #f3e9ff;
+  --radius: 4px;
+  --radius-small: 3px;
+  --shadow: 0 12px 40px rgba(31, 19, 70, 0.08);
+  --space: 8px;
+  --content-width: 880px;
+  --ease: 0.3s ease;
+}
+/* Dark: follows the system unless the user picked a theme (prefs.js sets data-theme on <html>). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #16102e; --surface: #221a47; --surface-soft: #2a2157; --text: #ede9f7; --heading: #ede9f7;
+    --text-soft: #a0a3b1; --line: #3a2f6b; --accent: #8c85ff; --accent-strong: #b7b0ff; --accent-soft: #2f2563;
+    --accent-text: #16102e; --link: #b7b0ff; --ok: #4fd1b0; --ok-soft: #173b3a; --grow: #ffc97a; --grow-soft: #3d2f1e;
+    --term: #33276b; --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #16102e; --surface: #221a47; --surface-soft: #2a2157; --text: #ede9f7; --heading: #ede9f7;
+  --text-soft: #a0a3b1; --line: #3a2f6b; --accent: #8c85ff; --accent-strong: #b7b0ff; --accent-soft: #2f2563;
+  --accent-text: #16102e; --link: #b7b0ff; --ok: #4fd1b0; --ok-soft: #173b3a; --grow: #ffc97a; --grow-soft: #3d2f1e;
+  --term: #33276b; --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+/* Reading preferences (prefs.js applyReadingPrefs): text size and line spacing chosen in the study settings. */
+:root[data-reading-size="small"] { font-size: 15px; }
+:root[data-reading-size="large"] { font-size: 20px; }
+:root[data-reading-line="airy"] { --reading-line: 2; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body); /* the reading font the learner picked applies to all running text */
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.2; margin: 0; color: var(--heading); }
+h1 { font-size: 2.6rem; font-weight: 500; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.25rem; }
+p { margin: 0; }
+/* House rule: everything clickable is underlined. */
+a, button, .clickable { text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+a { color: var(--link); }
+button { font: inherit; color: inherit; }
+.topbar, button, select, input, .button, .pill { font-family: var(--font-ui); } /* controls keep the calm UI font */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+mark.term { background: var(--term); color: inherit; padding: 0 0.2em; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ---- top bar (drawn by nav.js) ---- */
+.topbar {
+  display: flex; align-items: center; flex-wrap: wrap; gap: calc(var(--space) * 1.5) calc(var(--space) * 3);
+  padding: calc(var(--space) * 2) calc(var(--space) * 4);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+.topbar .brand { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; font-style: italic; color: var(--heading); }
+.topbar nav { display: flex; gap: calc(var(--space) * 3); flex-wrap: wrap; }
+.topbar nav a { color: var(--text-soft); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.topbar nav a[aria-current="page"] { color: var(--accent-strong); font-weight: 700; }
+.topbar .lang-switch { margin-left: auto; display: flex; align-items: center; gap: 2px; color: var(--text-soft); font-size: 0.82rem; }
+.topbar .lang-switch button { border: 0; background: none; padding: 4px 6px; letter-spacing: 0.08em; color: var(--text-soft); }
+.topbar .lang-switch button[aria-pressed="true"] { color: var(--accent-strong); font-weight: 700; }
+
+/* ---- page frame ---- */
+.page { max-width: var(--content-width); margin: 0 auto; padding: calc(var(--space) * 7) calc(var(--space) * 3) calc(var(--space) * 12); }
+.page.wide { max-width: 1200px; }
+.lead { color: var(--text-soft); font-size: 1.08rem; margin-top: calc(var(--space) * 1.5); max-width: 65ch; }
+.invite { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; color: var(--heading); } /* emotive line, use sparingly */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* ---- buttons: outlined rectangles; .primary = the ONE main action of a page ---- */
+.button {
+  display: inline-block; border: 2px solid var(--accent); border-radius: 0; padding: 10px 22px;
+  background: transparent; color: var(--accent-strong); font-weight: 600; font-size: 0.85rem;
+  letter-spacing: 0.08em; text-transform: uppercase; transition: background-color var(--ease), color var(--ease);
+}
+.button:hover, .button.primary { background: var(--accent); color: var(--accent-text); }
+.button.primary:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
+.button.quiet { border: 0; background: transparent; color: var(--link); padding: 4px 8px; font-weight: 500; text-transform: none; letter-spacing: 0; font-size: inherit; }
+.button[disabled] { opacity: 0.45; cursor: default; }
+
+/* ---- shared small parts ---- */
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.8rem; background: var(--surface-soft); color: var(--text-soft); }
+.pill.ok { background: var(--ok-soft); color: var(--ok); }
+.pill.grow { background: var(--grow-soft); color: var(--grow); }
+.meter { height: 8px; border-radius: 4px; background: var(--surface-soft); overflow: hidden; }
+.meter > span { display: block; height: 100%; width: 0; background: var(--accent); transition: width 0.7s ease; }
+/* Self-rating row used by cards and quiz: four buttons, ratings 0-3 (docs/CONTENT_MODEL.txt progress.json). */
+.rating { display: flex; flex-wrap: wrap; gap: var(--space); }
+.rating button { flex: 1 1 140px; border: 2px solid var(--line); background: var(--surface); padding: 12px 10px; border-radius: var(--radius); }
+.rating button[data-rating="0"], .rating button[data-rating="1"] { border-color: var(--grow); color: var(--grow); }
+.rating button[data-rating="2"], .rating button[data-rating="3"] { border-color: var(--ok); color: var(--ok); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

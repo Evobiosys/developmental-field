@@ -1,0 +1,19 @@
+/* SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later */
+/* Start page only: the grid of module cards. */
+.module-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: calc(var(--space) * 2.5); margin-top: calc(var(--space) * 5); }
+.module-card { display: flex; flex-direction: column; gap: var(--space); padding: calc(var(--space) * 3); color: var(--text); text-decoration: none; min-height: 150px; }
+.module-card h2 { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+.module-card p { color: var(--text-soft); }
+.module-card:hover { border-color: var(--accent); }
+
+/* the one honest line of a static (exported) site: demo content, runs in the browser, link to the source */
+.demo-note { margin-top: var(--space); max-width: 65ch; color: var(--text-soft); font-size: 0.95rem; }
+.demo-note[hidden] { display: none; }
+
+/* greeting, readiness and the ONE next step (primary button) */
+.invite { margin-top: calc(var(--space) * 1.5); }
+.next { margin-top: calc(var(--space) * 4); padding: calc(var(--space) * 4); display: flex; flex-direction: column; align-items: flex-start; gap: calc(var(--space) * 1.5); }
+.next[hidden] { display: none; }
+.small-readiness, .next-title { color: var(--text-soft); font-size: 0.95rem; }
+.step-text { max-width: 65ch; }
+@media (max-width: 560px) { .next { padding: calc(var(--space) * 2.5); } }

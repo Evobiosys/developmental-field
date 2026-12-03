@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "q04",
+  "question": "Welche Kritik gibt es am Big-Five-Modell?",
+  "core": "Selbstberichte sind verzerrbar, fünf Faktoren erfassen nicht alles, und das Modell erklärt Persönlichkeit nicht.",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Kritikpunkte",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Big Five **beschreiben**, sie erklären nicht [^f1]."
+        },
+        {
+          "type": "compare",
+          "columns": [
+            "Big Five",
+            "HEXACO"
+          ],
+          "rows": [
+            {
+              "label": "Faktoren",
+              "cells": [
+                "fünf",
+                "sechs"
+              ]
+            },
+            {
+              "label": "Zusätzlich",
+              "cells": [
+                "–",
+                "Ehrlichkeit-Bescheidenheit"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exam_tip",
+          "text": "Nenne zwei Kritikpunkte und *eine* Alternative (HEXACO)."
+        }
+      ]
+    }
+  ],
+  "terms": [],
+  "persons": [],
+  "footnotes": [
+    {
+      "id": "f1",
+      "kind": "material",
+      "file_id": "de40b19f1e00",
+      "page": 3,
+      "quote": "Die Big Five beschreiben Unterschiede, erklären aber nicht, wie Persönlichkeit entsteht."
+    }
+  ],
+  "cards": [
+    {
+      "id": "q04-c1",
+      "kind": "basic",
+      "back": "Ehrlichkeit-Bescheidenheit.",
+      "front": "Welcher sechste Faktor steht im HEXACO-Modell?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q04-z1",
+      "kind": "open",
+      "prompt": "Nenne zwei Kritikpunkte am Big-Five-Modell.",
+      "answer": "Selbstberichte sind verzerrbar; das Modell beschreibt nur.",
+      "points": [
+        "zwei Punkte",
+        "Begründung"
+      ]
+    }
+  ],
+  "status": "draft"
+}

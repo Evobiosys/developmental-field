@@ -1,0 +1,60 @@
+/* SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later */
+/* Styles of the quiz page only. Colours and sizes come from /lernraum/shared/theme.css.
+   Roles: --accent = the one action, --ok = known / right, --grow = not yet (never red). */
+#stage { margin-top: calc(var(--space) * 4); }
+.stack > * + * { margin-top: calc(var(--space) * 3); }
+#stage p, #stage .prompt { max-width: 65ch; }
+.meta { color: var(--text-soft); font-size: 0.9rem; }
+[tabindex="-1"]:focus { outline: none; }
+
+/* start: three cards, action row at the same height in every card */
+.mode-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: calc(var(--space) * 3); }
+.mode-card { display: flex; flex-direction: column; gap: calc(var(--space) * 1.5); padding: calc(var(--space) * 3); }
+.mode-card h2 { font-size: 1.5rem; }
+.mode-card .mode-text { flex: 1; color: var(--text-soft); }
+.mode-card .pill { align-self: flex-start; }
+.mode-card .button { align-self: flex-start; }
+.mode-card .meta-row { display: flex; align-items: center; min-height: 28px; }
+
+/* one task */
+.prompt { font-family: var(--font-display); font-size: 1.7rem; font-weight: 600; line-height: 1.3; color: var(--heading); }
+.invite-line { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; color: var(--heading); max-width: 65ch; }
+.timer-row { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space); }
+.timer-row .meta { min-width: 9ch; }
+label.field { display: block; font-size: 0.9rem; color: var(--text-soft); margin-bottom: 4px; }
+textarea {
+  width: 100%; max-width: 65ch; min-height: 96px; font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space) calc(var(--space) * 1.5);
+}
+.answer-box { background: var(--surface-soft); border-radius: var(--radius-small); padding: calc(var(--space) * 2) calc(var(--space) * 2.5); max-width: 65ch; }
+.answer-box h3 { font-size: 1.1rem; margin-bottom: 4px; }
+fieldset { border: 0; padding: 0; margin: 0; }
+legend { font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--heading); padding: 0; margin-bottom: var(--space); }
+.check { display: flex; gap: var(--space); align-items: flex-start; padding: 4px 0; max-width: 65ch; }
+.check input { margin-top: 0.4em; accent-color: var(--accent); }
+.rating button { transition: background-color var(--ease); }
+.rating button[aria-pressed="true"] { font-weight: 700; }
+.rating button[data-rating="0"][aria-pressed="true"], .rating button[data-rating="1"][aria-pressed="true"] { background: var(--grow-soft); }
+.rating button[data-rating="2"][aria-pressed="true"], .rating button[data-rating="3"][aria-pressed="true"] { background: var(--ok-soft); }
+.status { min-height: 1.6em; color: var(--text-soft); }
+.status.is-ok { color: var(--ok); }
+.status.is-grow { color: var(--grow); }
+
+/* answer options (mc, truefalse) */
+.options { display: flex; flex-direction: column; gap: var(--space); max-width: 65ch; }
+.option {
+  display: flex; justify-content: space-between; gap: var(--space); text-align: left; width: 100%;
+  background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 12px 14px;
+  transition: background-color var(--ease), border-color var(--ease);
+}
+.option[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.option.is-correct { border-color: var(--ok); background: var(--ok-soft); }
+.option.is-picked-wrong { border-color: var(--grow); background: var(--grow-soft); }
+.option-mark { font-size: 0.85rem; color: var(--text-soft); white-space: nowrap; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space); align-items: center; }
+
+/* summary */
+.summary-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space); max-width: 65ch; }
+.summary-row { display: grid; grid-template-columns: 1fr auto; gap: var(--space) calc(var(--space) * 2); align-items: center; padding: calc(var(--space) * 1.5) calc(var(--space) * 2); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-small); }
+.summary-row .summary-q { overflow-wrap: anywhere; }
+@media (max-width: 560px) { .prompt { font-size: 1.4rem; } .summary-row { grid-template-columns: 1fr; } }

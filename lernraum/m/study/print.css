@@ -1,0 +1,77 @@
+/* SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later
+ * Print layout of the study script (page boxes come from print.js pageCss, because @page cannot depend on a body class).
+ * R4 body >= 11pt, R3 one accent per page (the key message box), R5 whitespace between groups, R16 ruled recall box per section,
+ * R22 margin prompt per section, R27 wide note column (~40 %) with a faint dot grid.
+ * layout-tablet: colour as on screen, calm.  layout-a4: black/white/greys only, hairlines >= 0.5pt, saves toner. */
+html { font-size: 11pt; --rule: #c9c3dc; } /* on html, not body: html.layout-a4 below must be able to override it */
+html.layout-tablet { --page-width: 200mm; }
+html.layout-a4 { --page-width: 210mm; }
+body { background: #fff; --line-height-print: 7.5mm; }
+html.layout-a4 {
+  --text: #000; --heading: #000; --text-soft: #444; --line: #777; --accent: #000; --accent-strong: #000; --accent-soft: #fff;
+  --link: #000; --ok: #000; --grow: #000; --term: transparent; --surface: #fff; --surface-soft: #fff; --rule: #999;
+}
+html.layout-a4 mark.term { font-weight: 700; }
+html.layout-a4 .b-figure img { filter: grayscale(1); }
+html.layout-a4 .p-core { border-left: 2pt solid #000; background: none; }
+html.layout-a4 .b-compare th { background: none; font-weight: 700; }
+html.layout-a4 .b-mnemonic { background: none; border: 0.5pt solid #777; }
+html.layout-a4 .b-tip { border: 0.5pt solid #777; border-left: 2pt solid #000; }
+html.layout-a4 .p-recall { border-color: #777; }
+a { color: inherit; }
+main { line-height: 1.5; margin: 0 auto; }
+/* same content width (page minus 12 mm side margins) on screen, in print and in the PDF run, so the page fill measured in print.js matches */
+h1 { font-size: 20pt; font-weight: 600; }
+h2 { font-size: 13pt; margin: 0 0 3mm; break-after: avoid; }
+.block, .p-core, .p-recall, .u-term, .u-person, .u-footnotes li { break-inside: avoid; }
+.block { max-width: none; margin: 4mm 0; }
+.b-compare { overflow: visible; }
+.b-compare table { font-size: 10pt; }
+.b-compare th, .b-compare td { border-width: 0.5pt; padding: 1.5mm 2mm; }
+.u-footnotes { font-size: 9.5pt; max-width: none; color: var(--text-soft); }
+.u-person img { width: 18mm; height: 18mm; }
+
+.p-cover { page-break-after: always; break-after: page; }
+.p-cover h1 { font-size: 28pt; margin: 6mm 0 10mm; }
+.p-cover h2 { margin-top: 12mm; }
+.p-howto { padding-left: 1.3em; max-width: 120mm; }
+.p-howto li { margin: 3mm 0; }
+.p-kicker { font-family: var(--font-ui); font-size: 9pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); }
+.p-date { color: var(--text-soft); }
+
+/* Unit: main text in the left ~57 %, the right ~40 % stays free and carries the dot grid (cover layer hides the dots on the left). */
+.p-unit {
+  break-before: page;
+  background-image:
+    linear-gradient(#fff, #fff),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'><circle cx='5' cy='5' r='0.55' fill='%23b9b0e0'/></svg>");
+  background-repeat: no-repeat, repeat;
+  background-size: 59% 100%, 5mm 5mm;
+  background-position: left top, 0 0;
+}
+html.layout-a4 .p-unit {
+  background-image:
+    linear-gradient(#fff, #fff),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'><circle cx='5' cy='5' r='0.55' fill='%23bdbdbd'/></svg>");
+}
+.p-unit > * { max-width: 57%; }
+.p-unit > .p-section { max-width: none; }
+.p-unit h1 { margin: 2mm 0 6mm; }
+.p-core { background: var(--accent-soft); border-left: 1.5mm solid var(--accent); padding: 4mm 5mm; margin-bottom: 8mm; }
+.p-core p { font-size: 12pt; }
+.p-section { margin-top: 8mm; position: relative; }
+.p-section > :not(.p-prompt) { max-width: 57%; }
+.p-section > .block { max-width: 57%; }
+.p-prompt { float: right; width: 38%; margin: 1mm 0 0; font-family: var(--font-display); font-style: italic; font-size: 12pt; color: var(--text-soft); }
+.p-recall { margin-top: 5mm; border: 0.5pt solid var(--rule); border-radius: 1mm; padding: 2mm 3mm 0; background: #fff; }
+.p-recall-label { font-family: var(--font-ui); font-size: 9pt; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-soft); }
+.p-line { height: var(--line-height-print); border-bottom: 0.5pt solid var(--rule); box-sizing: border-box; }
+.p-line:last-child { border-bottom: 0; } /* the box border closes the last line */
+.p-extra { margin-top: 8mm; break-inside: auto; }
+
+@media screen {
+  body { background: #d9d6cf; margin: 0; }
+  main { width: var(--page-width); margin: 8mm auto; background: #fff; padding: 14mm 12mm; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15); }
+  .p-unit, .p-cover { margin-bottom: 10mm; }
+}
+@media print { main { width: calc(var(--page-width) - 24mm); padding: 0; margin: 0; } }

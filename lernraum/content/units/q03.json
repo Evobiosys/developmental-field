@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "q03",
+  "question": "Wie werden die Big Five gemessen?",
+  "core": "Meist mit Fragebögen zur Selbstbeschreibung, zum Beispiel dem NEO-PI-R.",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Fragebögen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Messung beruht auf Selbstbeschreibung [^f1]."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "NEO-PI-R: ausführliche Fassung",
+            "NEO-FFI: kürzere Fassung"
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Selbstbericht",
+          "text": "Die Person beschreibt sich selbst, meist auf einer Skala."
+        }
+      ]
+    }
+  ],
+  "terms": [],
+  "persons": [],
+  "footnotes": [
+    {
+      "id": "f1",
+      "kind": "material",
+      "file_id": "de40b19f1e00",
+      "page": 3,
+      "quote": "Gemessen werden die Big Five meist mit Fragebögen zur Selbstbeschreibung"
+    }
+  ],
+  "cards": [
+    {
+      "id": "q03-c1",
+      "kind": "cloze",
+      "front": "Das kürzere Inventar heißt {{c1::NEO-FFI}}.",
+      "back": "NEO-FFI"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q03-z1",
+      "kind": "truefalse",
+      "prompt": "Die Big Five werden meist per Selbstbericht gemessen.",
+      "answer": "Wahr.",
+      "points": [
+        "Selbstbericht genannt"
+      ],
+      "options": [
+        "wahr",
+        "falsch"
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,61 @@
+/* SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later
+ * Styles of the study page (overview + reading view). Colours/sizes from /lernraum/shared/theme.css; block styles in /lernraum/shared/blocks.css.
+ * R3: ONE accent per view = the primary button of the overview/recall gate, then the key message box in the reading view.
+ * R5/R8: generous gaps, max 65ch lines, few chunks. Reading prefs arrive as data attributes on <html> (reading_prefs.js). */
+/* [data-reading-size] / [data-reading-line] rules live in /lernraum/shared/theme.css so every page follows them. */
+.study { line-height: var(--reading-line, 1.7); }
+.study-head { display: flex; justify-content: space-between; align-items: flex-start; gap: calc(var(--space) * 2); }
+.study-titles { min-width: 0; }
+.aa { border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--surface); color: var(--link); padding: 6px 14px; font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; }
+.crumb { font-size: 0.9rem; }
+
+.settings { font-size: 15px; line-height: 1.45; /* the panel keeps its own size whatever reading size is chosen */
+  margin-top: calc(var(--space) * 3); padding: calc(var(--space) * 3); display: grid; gap: calc(var(--space) * 3); transition: opacity var(--ease); }
+.settings[hidden] { display: none; }
+.settings h2 { font-size: 22px; }
+.setting { border: 0; padding: 0; margin: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: var(--space) calc(var(--space) * 3); }
+.setting legend { font-family: var(--font-ui); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); padding: 0; margin-bottom: var(--space); }
+.choice { display: flex; align-items: baseline; gap: var(--space); cursor: pointer; }
+.choice input { accent-color: var(--accent); margin-top: 0.3em; }
+.font-setting { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.font-setting legend { grid-column: 1 / -1; }
+.font-setting .choice { align-items: flex-start; border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space) calc(var(--space) * 1.5); background: var(--bg); }
+.font-setting .choice-label { display: grid; gap: 2px; }
+.font-sample { font-size: 16px; line-height: 1.4; }
+.font-note { color: var(--text-soft); font-size: 0.85rem; }
+
+.print-panel, .empty-state { margin: calc(var(--space) * 4) 0; padding: calc(var(--space) * 3); display: grid; gap: calc(var(--space) * 2); justify-items: start; }
+.print-panel h2 { font-size: 1.4rem; }
+.print-panel .lead { margin: 0; }
+.print-font { display: grid; gap: 4px; font-size: 0.9rem; color: var(--text-soft); }
+.print-font select { font: inherit; color: var(--text); background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); padding: 6px 10px; }
+.pdf-list ul { padding-left: 1.2em; }
+
+.catalogue h2 { margin-top: calc(var(--space) * 5); font-size: 1.35rem; }
+.q-list { list-style: none; margin: var(--space) 0 0; padding: 0; }
+.q-row { display: grid; grid-template-columns: 3ch minmax(0, 1fr) 9.5em; gap: calc(var(--space) * 2); align-items: baseline; padding: calc(var(--space) * 1.5) 0; border-bottom: 1px solid var(--line); }
+.q-num { color: var(--text-soft); font-variant-numeric: tabular-nums; }
+.q-row .pill { justify-self: end; white-space: nowrap; }
+@media (max-width: 520px) { .q-row { grid-template-columns: 3ch minmax(0, 1fr); } .q-row .pill { grid-column: 2; justify-self: start; } }
+
+.q-number { margin-top: calc(var(--space) * 4); color: var(--text-soft); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.unit h1 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); margin: var(--space) 0 calc(var(--space) * 4); max-width: 24em; overflow-wrap: anywhere; }
+.recall { max-width: 65ch; padding: calc(var(--space) * 4) 0; display: grid; gap: calc(var(--space) * 2.5); justify-items: start; }
+.recall-why { color: var(--text-soft); }
+.core { max-width: 65ch; background: var(--accent-soft); border-left: 4px solid var(--accent); padding: calc(var(--space) * 2.5) calc(var(--space) * 3); border-radius: 0 var(--radius) var(--radius) 0; }
+.core:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
+.core-label { font-family: var(--font-ui); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); }
+.core-text { font-size: 1.2rem; margin-top: 4px; }
+.u-section { display: grid; grid-template-columns: minmax(0, 65ch) minmax(0, 17rem); gap: 0 calc(var(--space) * 6); margin-top: calc(var(--space) * 6); }
+.u-main h2 { margin-bottom: var(--space); }
+.u-margin { align-self: start; padding-top: calc(var(--space) * 1.5); font-family: var(--font-display); font-style: italic; font-size: 1.15rem; color: var(--text-soft); }
+@media (max-width: 1060px) { .u-section { grid-template-columns: minmax(0, 1fr); } .u-margin { margin-top: var(--space); } }
+.u-extra { margin-top: calc(var(--space) * 6); }
+.u-extra h2 { margin-bottom: calc(var(--space) * 1.5); }
+.u-end { margin-top: calc(var(--space) * 8); padding-top: calc(var(--space) * 3); border-top: 1px solid var(--line); display: grid; gap: calc(var(--space) * 2); }
+.u-practice, .u-around { display: flex; flex-wrap: wrap; gap: calc(var(--space) * 1.5) calc(var(--space) * 4); margin: 0; }
+
+/* D5: self-rating of a unit without cards/quiz (the .rating row itself lives in /lernraum/shared/theme.css) */
+.self-rating { display: flex; flex-direction: column; gap: var(--space); max-width: 65ch; margin: calc(var(--space) * 4) 0; }
+.self-rating .rating button[aria-pressed="true"] { font-weight: 700; }
+.rating-status { color: var(--text-soft); min-height: 1.5em; }

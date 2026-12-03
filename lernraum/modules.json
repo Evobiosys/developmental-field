@@ -1,0 +1,41 @@
+{
+  "exam_id": "demo",
+  "modules": [
+    {
+      "name": "study",
+      "title": "Lernskript",
+      "description": "Jede Prüfungsfrage mit Antwort, Quellen und Platz für deine Notizen. Auch als PDF.",
+      "icon": "book",
+      "order": 20,
+      "entry": "/lernraum/m/study/",
+      "static": true
+    },
+    {
+      "name": "cards",
+      "title": "Karten",
+      "description": "Karteikarten, die in ruhigem Takt wiederkommen, bis sie sitzen.",
+      "icon": "cards",
+      "order": 30,
+      "entry": "/lernraum/m/cards/",
+      "static": true
+    },
+    {
+      "name": "quiz",
+      "title": "Üben",
+      "description": "Fragen üben, so wie sie in der Prüfung kommen.",
+      "icon": "quiz",
+      "order": 40,
+      "entry": "/lernraum/m/quiz/",
+      "static": true
+    },
+    {
+      "name": "progress",
+      "title": "Fortschritt",
+      "description": "Sieh, wie weit du schon bist, und finde deinen nächsten kleinen Schritt.",
+      "icon": "bloom",
+      "order": 50,
+      "entry": "/lernraum/m/progress/",
+      "static": true
+    }
+  ]
+}

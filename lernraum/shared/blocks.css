@@ -1,0 +1,37 @@
+/* SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later
+ * Styles of the content blocks drawn by blocks.js (reading view, print page, notebook). Variables from theme.css only.
+ * Colour roles: --accent is NOT used here (the one accent per view belongs to the key message of the page);
+ * blocks stay neutral and differ by shape: tip = side rule, mnemonic = soft surface. */
+.block { margin: calc(var(--space) * 2.5) 0; max-width: 65ch; }
+.b-p { margin: calc(var(--space) * 2) 0; }
+.b-list { padding-left: 1.4em; }
+.b-list li + li { margin-top: 0.3em; }
+.b-definition { margin: calc(var(--space) * 2.5) 0; padding-left: calc(var(--space) * 2); border-left: 2px solid var(--line); }
+.b-definition dt { font-weight: 700; }
+.b-definition dd { margin: 0.2em 0 0; }
+.b-quote { margin: calc(var(--space) * 2.5) 0; padding-left: calc(var(--space) * 2.5); border-left: 3px solid var(--line); font-style: italic; }
+.b-compare { max-width: none; overflow-x: auto; }
+.b-compare table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+.b-compare th, .b-compare td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+.b-compare th { background: var(--surface-soft); font-weight: 600; }
+.b-mnemonic, .b-tip { padding: calc(var(--space) * 1.5) calc(var(--space) * 2); border-radius: var(--radius-small); }
+.b-mnemonic { background: var(--surface-soft); }
+.b-tip { border-left: 3px solid var(--text-soft); background: var(--surface); border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.block-label { font-family: var(--font-ui); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 4px; }
+.b-figure { margin-left: 0; margin-right: 0; }
+.b-figure img { max-width: 100%; height: auto; border-radius: var(--radius-small); background: #fff; } /* figures are drawn for white paper, also in dark mode */
+.b-figure figcaption { color: var(--text-soft); font-size: 0.9em; margin-top: 4px; }
+.fn-ref { font-size: 0.8em; padding: 0 1px; }
+.u-terms { margin: 0; }
+.u-term { margin: calc(var(--space) * 1.5) 0; }
+.u-term dt { font-weight: 700; }
+.u-term dd { margin: 0.2em 0 0; max-width: 65ch; }
+.u-persons { list-style: none; margin: 0; padding: 0; display: grid; gap: calc(var(--space) * 2); }
+.u-person { display: flex; gap: calc(var(--space) * 2); align-items: flex-start; }
+.u-person img { width: 72px; height: 72px; object-fit: cover; border-radius: var(--radius-small); }
+.u-person span { display: block; }
+.u-role, .u-credit { color: var(--text-soft); font-size: 0.9em; }
+.u-footnotes { margin: 0; padding-left: 1.6em; font-size: 0.9em; color: var(--text-soft); max-width: 65ch; }
+.u-footnotes li { margin: 0.5em 0; overflow-wrap: anywhere; }
+.u-footnotes li:target { background: var(--surface-soft); }
+.fn-meta { font-style: italic; }

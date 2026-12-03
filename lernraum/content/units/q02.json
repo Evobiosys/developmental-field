@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "q02",
+  "question": "Wie wurden die Big Five gefunden?",
+  "core": "Aus der Alltagssprache: Man sammelte Eigenschaftswörter und verdichtete sie per Faktorenanalyse zu fünf Gruppen.",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Der lexikalische Ansatz",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wichtige Unterschiede zwischen Menschen sind in der Sprache verankert [^f1]."
+        },
+        {
+          "type": "quote",
+          "text": "The Big Five model originated from the lexical hypothesis, which suggests that the most important personality traits are encoded in language.",
+          "footnote": "f2"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Lexikalische Hypothese",
+      "definition": "Annahme, dass wichtige Persönlichkeitsmerkmale in der Sprache stecken.",
+      "footnotes": [
+        "f2"
+      ]
+    }
+  ],
+  "persons": [
+    {
+      "name": "Gordon W. Allport",
+      "years": "1897–1967",
+      "role": "US-Persönlichkeitspsychologe, Eigenschaftswörter 1936",
+      "image": null,
+      "image_credit": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "f1",
+      "kind": "material",
+      "file_id": "de40b19f1e00",
+      "page": 2,
+      "quote": "Allport und Odbert sammelten 1936 rund 4500 Eigenschaftswörter."
+    },
+    {
+      "id": "f2",
+      "kind": "web",
+      "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits",
+      "citation": "Wikipedia (2026). Big Five personality traits. Wikimedia Foundation.",
+      "tier": "C",
+      "peer_reviewed": false,
+      "accessed": "2026-12-03",
+      "quote": "the most important personality traits are encoded in language"
+    }
+  ],
+  "cards": [
+    {
+      "id": "q02-c1",
+      "kind": "basic",
+      "front": "Was besagt der lexikalische Ansatz?",
+      "back": "Wichtige Persönlichkeitsunterschiede stecken in der Alltagssprache."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q02-z1",
+      "kind": "mc",
+      "prompt": "Womit wurden die Eigenschaftswörter zu fünf Gruppen verdichtet?",
+      "answer": "Mit Faktorenanalyse.",
+      "points": [
+        "Faktorenanalyse genannt"
+      ],
+      "options": [
+        "Hirnscans",
+        "Faktorenanalyse",
+        "Traumdeutung"
+      ],
+      "correct": [
+        1
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "q01",
+  "question": "Was sind die Big Five?",
+  "core": "Die Big Five sind ein Modell, das Persönlichkeit mit fünf breiten Dimensionen beschreibt: Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Neurotizismus.",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Die fünf Dimensionen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Das Fünf-Faktoren-Modell beschreibt **Persönlichkeit** auf fünf Kontinuen [^f1]."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Offenheit für Erfahrungen",
+            "Gewissenhaftigkeit",
+            "Extraversion",
+            "Verträglichkeit",
+            "Neurotizismus"
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "text": "**OCEAN** (englisch): Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism."
+        },
+        {
+          "type": "figure",
+          "src": "media/figures/q01-1.svg",
+          "caption": "Demo-Grafik: fünf Dimensionen als Balken (erfunden)."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "So sagst du es in der Prüfung",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Big Five",
+          "text": "Fünf breite, voneinander weitgehend unabhängige Persönlichkeitsdimensionen."
+        },
+        {
+          "type": "exam_tip",
+          "text": "Nenne zuerst die fünf Namen, dann *ein* Beispiel je Dimension."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Kontinuum",
+      "definition": "Ein Merkmal, das in kleinen Stufen von niedrig bis hoch reicht.",
+      "footnotes": [
+        "f1"
+      ]
+    }
+  ],
+  "persons": [],
+  "footnotes": [
+    {
+      "id": "f1",
+      "kind": "material",
+      "file_id": "de40b19f1e00",
+      "page": 1,
+      "quote": "Merkhilfe: OCEAN."
+    }
+  ],
+  "cards": [
+    {
+      "id": "q01-c1",
+      "kind": "basic",
+      "front": "Wofür steht OCEAN?",
+      "back": "Die fünf Big-Five-Dimensionen (englische Anfangsbuchstaben)."
+    },
+    {
+      "id": "q01-c2",
+      "kind": "cloze",
+      "back": "fünf",
+      "front": "Die Big Five beschreiben Persönlichkeit mit {{c1::fünf}} Dimensionen."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01-z1",
+      "kind": "open",
+      "prompt": "Nenne die fünf Big-Five-Dimensionen.",
+      "answer": "Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit, Neurotizismus.",
+      "points": [
+        "alle fünf genannt",
+        "als Kontinuum beschrieben"
+      ]
+    }
+  ],
+  "status": "verified"
+}

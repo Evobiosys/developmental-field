@@ -1,0 +1,50 @@
+[
+  {
+    "file": "lernskript_tablet_nunito-sans.pdf",
+    "layout": "tablet",
+    "font": "nunito-sans",
+    "pages": 6,
+    "bytes": 680786,
+    "made_at": "2026-12-03T20:07:02.013Z"
+  },
+  {
+    "file": "lernskript_tablet_literata.pdf",
+    "layout": "tablet",
+    "font": "literata",
+    "pages": 6,
+    "bytes": 692512,
+    "made_at": "2026-12-03T20:07:02.213Z"
+  },
+  {
+    "file": "lernskript_tablet_atkinson-hyperlegible-next.pdf",
+    "layout": "tablet",
+    "font": "atkinson-hyperlegible-next",
+    "pages": 6,
+    "bytes": 685476,
+    "made_at": "2026-12-03T20:07:02.411Z"
+  },
+  {
+    "file": "lernskript_a4_nunito-sans.pdf",
+    "layout": "a4",
+    "font": "nunito-sans",
+    "pages": 6,
+    "bytes": 496902,
+    "made_at": "2026-12-03T20:07:02.621Z"
+  },
+  {
+    "file": "lernskript_a4_literata.pdf",
+    "layout": "a4",
+    "font": "literata",
+    "pages": 6,
+    "bytes": 507830,
+    "made_at": "2026-12-03T20:07:02.833Z"
+  },
+  {
+    "file": "lernskript_a4_atkinson-hyperlegible-next.pdf",
+    "layout": "a4",
+    "font": "atkinson-hyperlegible-next",
+    "pages": 6,
+    "bytes": 501624,
+    "made_at": "2026-12-03T20:07:03.044Z"
+  }
+]

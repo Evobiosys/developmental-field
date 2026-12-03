@@ -1,0 +1,122 @@
+[
+  {
+    "id": "atkinson-hyperlegible-next",
+    "label": "Atkinson Hyperlegible Next",
+    "css_family": "Atkinson Hyperlegible Next",
+    "kind": "sans",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Besonders gut lesbar, Buchstaben klar unterscheidbar.",
+      "en": "Easy to tell letters apart, very legible."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "literata",
+    "label": "Literata",
+    "css_family": "Literata",
+    "kind": "serif",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Ruhige Lese-Serife, gemacht für lange Texte.",
+      "en": "A calm reading serif made for long texts."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "source-serif-4",
+    "label": "Source Serif 4",
+    "css_family": "Source Serif 4",
+    "kind": "serif",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Klare, nüchterne Serife.",
+      "en": "A clear, sober serif."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "inter",
+    "label": "Inter",
+    "css_family": "Inter",
+    "kind": "sans",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Schlichte Bildschirmschrift ohne Serifen.",
+      "en": "Plain screen sans-serif."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "lexend",
+    "label": "Lexend",
+    "css_family": "Lexend",
+    "kind": "dyslexia-friendly",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Weite Buchstabenabstände für flüssiges Lesen.",
+      "en": "Wide spacing for fluent reading."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "eb-garamond",
+    "label": "EB Garamond",
+    "css_family": "EB Garamond",
+    "kind": "serif",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Klassische Buchschrift im Garamond-Stil.",
+      "en": "Classic book type in Garamond style."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "cormorant-garamond",
+    "label": "Cormorant Garamond",
+    "css_family": "Cormorant Garamond",
+    "kind": "serif",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Die Überschriftenschrift: elegant, eher für Überschriften.",
+      "en": "The heading typeface: elegant, best for headings."
+    },
+    "license": "OFL-1.1"
+  },
+  {
+    "id": "nunito-sans",
+    "label": "Nunito Sans",
+    "css_family": "Nunito Sans",
+    "kind": "sans",
+    "sample": {
+      "de": "Die Integrative Therapie versteht den Menschen als Leibsubjekt. Straße, Übung, „Zitat“.",
+      "en": "Integrative therapy sees the person as an embodied subject."
+    },
+    "note": {
+      "de": "Die Standard-Textschrift: weich und ruhig.",
+      "en": "The default body typeface: soft and calm."
+    },
+    "license": "OFL-1.1"
+  }
+]

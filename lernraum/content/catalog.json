@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "areas": [
+    {
+      "id": "a1",
+      "title": "Grundlagen"
+    },
+    {
+      "id": "a2",
+      "title": "Messung und Kritik"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": "1",
+      "area": "a1",
+      "text": "Was sind die Big Five?",
+      "source": {
+        "file_id": "de40b19f1e00",
+        "page": 1
+      }
+    },
+    {
+      "id": "q02",
+      "number": "2",
+      "area": "a1",
+      "text": "Wie wurden die Big Five gefunden?",
+      "source": {
+        "file_id": "de40b19f1e00",
+        "page": 2
+      }
+    },
+    {
+      "id": "q03",
+      "number": "3",
+      "area": "a2",
+      "text": "Wie werden die Big Five gemessen?",
+      "source": {
+        "file_id": "de40b19f1e00",
+        "page": 3
+      }
+    },
+    {
+      "id": "q04",
+      "number": "4",
+      "area": "a2",
+      "text": "Welche Kritik gibt es am Big-Five-Modell?",
+      "source": {
+        "file_id": "de40b19f1e00",
+        "page": 3
+      }
+    }
+  ]
+}

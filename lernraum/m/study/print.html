@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: LicenseRef-AMPL-1.0 OR AGPL-3.0-or-later -->
+<!-- Print page: the whole script (or one question) laid out for the printer / "save as PDF". Logic: print.js. -->
+<!-- Options in the address: ?layout=tablet|a4 &font=<id from /lernraum/shared/fonts.json> &scope=all|q01 &autoprint=1 -->
+<html lang="de">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="study.print_document_title">Lernskript</title>
+  <link rel="stylesheet" href="/lernraum/shared/theme.css">
+  <link rel="stylesheet" href="/lernraum/shared/blocks.css">
+  <link rel="stylesheet" href="/lernraum/m/study/print.css">
+</head>
+<body>
+  <main id="doc" aria-busy="true"></main>
+  <script type="module" src="/lernraum/m/study/print.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "units": [
+    {
+      "id": "q01",
+      "question": "Was sind die Big Five?",
+      "status": "verified"
+    },
+    {
+      "id": "q02",
+      "question": "Wie wurden die Big Five gefunden?",
+      "status": "draft"
+    },
+    {
+      "id": "q03",
+      "question": "Wie werden die Big Five gemessen?",
+      "status": "draft"
+    },
+    {
+      "id": "q04",
+      "question": "Welche Kritik gibt es am Big-Five-Modell?",
+      "status": "draft"
+    }
+  ]
+}
